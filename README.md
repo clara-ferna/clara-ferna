@@ -18,7 +18,6 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 </p>
 
 ## 📊 Tecnologias e Ferramentas
-
 <img align="left" alt="Power BI" title="Power BI" width="35px"
 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2Lgqd9NFxoZMoSwgyKUSjw-5Lcdix_hmuU1HdPiL-g&s=10" />
 
