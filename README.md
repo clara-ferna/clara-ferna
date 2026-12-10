@@ -16,9 +16,9 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
-----
 
-**📊 Tecnologias e Ferramentas**
+
+## 📊 Tecnologias e Ferramentas
 
 <img align="left" alt="Power BI" title="Power BI" width="35px"
 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2Lgqd9NFxoZMoSwgyKUSjw-5Lcdix_hmuU1HdPiL-g&s=10" />
@@ -35,6 +35,8 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2Lgqd9NFxoZMoSwgyKU
 
 <br/>
 <br/>
+
+----
 
 **Conhecimentos:**
 - Análise e visualização de dados;
