@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eadcf8,50:f3d8e8,100:d8c5f2&height=100&section=footer" width="100%"/>
-</div>
+
 # 👩🏻‍💻 Clara Fernandes 
 
 **`Assistente de Dados | Business Intelligence | Power BI`**
@@ -45,9 +43,9 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 ---
 ## Experiência e Projetos
 
-**HD Informática:** suporte técnico, ferramentas digitais e apoio pedagógico em informática.
-**Projeto Nordestina Digital – UFPI:** ensino introdutório de programação em Python, inclusão digital e desenvolvimento de atividades práticas.
-**Women’s Safety Dashboard** desenvolvimento de um dashboard interativo no Power BI para análise da distribuição dos óbitos de mulheres por causas externas no estado do Piauí, entre 2015 e 2025.
+- **HD Informática:** suporte técnico, ferramentas digitais e apoio pedagógico em informática.
+- **Projeto Nordestina Digital – UFPI:** ensino introdutório de programação em Python, inclusão digital e desenvolvimento de atividades práticas.
+- **Women’s Safety Dashboard** desenvolvimento de um dashboard interativo no Power BI para análise da distribuição dos óbitos de mulheres por causas externas no estado do Piauí, entre 2015 e 2025.
 
 ---
 
