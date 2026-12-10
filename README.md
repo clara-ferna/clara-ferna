@@ -1,16 +1,88 @@
-## Hi there 👋
 
-<!--
-**clara-ferna/clara-ferna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👩🏻‍💻 Clara Fernandes 
 
-Here are some ideas to get you started:
+**`Analista de Dados | Business Intelligence | Power BI`**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Profissional da área de Tecnologia da Informação, bacharel em Sistemas de Informação pela Universidade Federal do Piauí (UFPI) e atualmente graduanda em Ciência de Dados pela Universidade Federal de Mato Grosso do Sul (UFMS). 
+Participei do projeto Nordestinas Digitais, atuando em atividades de programação em Python e introdução à análise de dados com alunas da rede estadual de ensino. Também desenvolvi o Women's Safety Dashboard, painel interativo em Power BI para visualização de dados sobre óbitos de mulheres no Piauí.
+
+---
+
+### 📊 Tecnologias e Ferramentas
+
+<img align="left" alt="Power BI" title="Power BI" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powerbi/powerbi-original.svg" />
+
+<img align="left" alt="Python" title="Python" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+
+<img align="left" alt="MySQL" title="MySQL" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
+
+<img align="left" alt="PostgreSQL" title="PostgreSQL" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+
+<img align="left" alt="HTML5" title="HTML5" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+
+<img align="left" alt="CSS3" title="CSS3" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+
+<br/>
+<br/>
+
+**Conhecimentos:**
+- Análise e visualização de dados;
+- Power BI e desenvolvimento de dashboards;
+- Excel e organização de informações;
+- Python e manipulação inicial de dados;
+- Banco de dados: MySQL e PostgreSQL;
+- HTML, CSS e JavaScript;
+- Tratamento e validação de dados.
+
+---
+
+### 💼 Experiência Profissional
+
+- **HD Informática:** suporte técnico, ferramentas digitais e apoio pedagógico em informática.
+- **Projeto Nordestina Digital – UFPI:** ensino introdutório de programação em Python, inclusão digital e desenvolvimento de atividades práticas.
+
+---
+
+### 🎓 Formação Acadêmica
+
+- Bacharelado em Sistemas de Informação – Universidade Federal do Piauí (UFPI) | Concluído.
+- Ciência de Dados – Universidade Federal de Mato Grosso do Sul (UFMS) | Em andamento.
+- Técnico em Informática – CEEP Ferdinand Freitas.
+
+---
+
+### 📈 Projetos em Destaque
+
+**Women's Safety Dashboard**
+
+Desenvolvimento de um dashboard interativo em Power BI para análise da distribuição dos óbitos de mulheres por causas externas no estado do Piauí, entre 2015 e 2025.
+
+- Organização e tratamento de dados públicos do DataSUS.
+- Construção de indicadores e métricas.
+- Desenvolvimento de visualizações interativas.
+- Análise descritiva e apresentação de informações por meio de dashboards.
+
+---
+
+### 📊 Estatísticas do GitHub
+
+<p>
+  <img 
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+  />
+
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
+  />
+</p>
+
+---
+
+### 📫 Contato
+
+- E-mail: clarasantos9y@gmail.com
+- GitHub: [Meu perfil](https://github.com/clara-ferna)
+
+**`Transformando dados em informações e informações em decisões.`**
