@@ -17,6 +17,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
   </a>
 </p>
 
+---
 
 <h3>📊 Tecnologias e Ferramentas</h3>
 
@@ -39,6 +40,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 - HTML, CSS e JavaScript;
 - Tratamento e validação de dados.
 
+---
 
 ### 💼 Experiência Profissional
 
