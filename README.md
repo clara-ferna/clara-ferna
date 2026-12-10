@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eadcf8,50:f3d8e8,100:d8c5f2&height=100&section=footer" width="100%"/>
+</div>
 # 👩🏻‍💻 Clara Fernandes 
 
 **`Assistente de Dados | Business Intelligence | Power BI`**
@@ -30,7 +32,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
   <img alt="CSS3" title="CSS3" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
 </p>
 
-<h3 align="center">♡ Conhecimentos</h3>
+## Conhecimentos
 
 - Análise e visualização de dados;
 - Power BI e desenvolvimento de dashboards;
@@ -41,7 +43,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 - Tratamento e validação de dados.
 
 ---
-<h3 align="center">✿ Experiência e Projetos</h3>
+## Experiência e Projetos
 
 **HD Informática:** suporte técnico, ferramentas digitais e apoio pedagógico em informática.
 **Projeto Nordestina Digital – UFPI:** ensino introdutório de programação em Python, inclusão digital e desenvolvimento de atividades práticas.
@@ -49,7 +51,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 
 ---
 
-<h3 align="center">୨୧ Formação Acadêmica</h3>
+## Formação Acadêmica
 
 - **Bacharelado em Sistemas de Informação** — Universidade Federal do Piauí (UFPI).
 - **Ciência de Dados** — Universidade Federal de Mato Grosso do Sul (UFMS).
@@ -57,7 +59,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
   
 ---
 
-<h3 align="center">♡ Vamos nos conectar?</h3>
+## Vamos nos conectar?
 
 - E-mail: clarasantos9y@gmail.com
 - GitHub: [Meu perfil](https://github.com/clara-ferna)
