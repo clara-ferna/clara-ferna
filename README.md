@@ -35,6 +35,8 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2Lgqd9NFxoZMoSwgyKU
 <br/>
 <br/>
 
+---
+
 **Conhecimentos:**
 - Análise e visualização de dados;
 - Power BI e desenvolvimento de dashboards;
