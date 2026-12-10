@@ -59,10 +59,8 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 
 ## Vamos nos conectar?
 
-- E-mail: clarasantos9y@gmail.com
-- GitHub: [Meu perfil](https://github.com/clara-ferna)
+- [E-mail](clarasantos9y@gmail.com)
+- [GitHub](https://github.com/clara-ferna)
 
 **`Transformando dados em informações e informações em decisões.`**
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eadcf8,50:f3d8e8,100:d8c5f2&height=100&section=footer" width="100%"/>
-</div>
+
