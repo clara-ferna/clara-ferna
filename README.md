@@ -10,7 +10,8 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 
 ### 📊 Tecnologias e Ferramentas
 
-<img align="left" alt="Power BI" title="Power BI" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powerbi/powerbi-original.svg" />
+<img align="left" alt="Power BI" title="Power BI" width="35px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powerbi/powerbi-original.svg" />
 
 <img align="left" alt="Python" title="Python" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 
