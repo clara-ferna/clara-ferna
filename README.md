@@ -17,26 +17,20 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
   </a>
 </p>
 
-## 📊 Tecnologias e Ferramentas
-<img align="left" alt="Power BI" title="Power BI" width="35px"
-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2Lgqd9NFxoZMoSwgyKUSjw-5Lcdix_hmuU1HdPiL-g&s=10" />
 
-<img align="left" alt="Python" title="Python" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+<h3>📊 Tecnologias e Ferramentas</h3>
 
-<img align="left" alt="MySQL" title="MySQL" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-
-<img align="left" alt="HTML5" title="HTML5" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-
-<img align="left" alt="CSS3" title="CSS3" width="35px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-
-<br/>
-<br/>
-
----
+<p align="left">
+  <img alt="Power BI" title="Power BI" width="35" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2Lgqd9NFxoZMoSwgyKUSjw-5Lcdix_hmuU1HdPiL-g&s=10" />
+  <img alt="Python" title="Python" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+  <img alt="MySQL" title="MySQL" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
+  <img alt="PostgreSQL" title="PostgreSQL" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+  <img alt="HTML5" title="HTML5" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+  <img alt="CSS3" title="CSS3" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+</p>
 
 **Conhecimentos:**
+
 - Análise e visualização de dados;
 - Power BI e desenvolvimento de dashboards;
 - Excel e organização de informações;
@@ -45,7 +39,6 @@ src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2Lgqd9NFxoZMoSwgyKU
 - HTML, CSS e JavaScript;
 - Tratamento e validação de dados.
 
----
 
 ### 💼 Experiência Profissional
 
