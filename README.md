@@ -7,7 +7,34 @@ Profissional da área de Tecnologia da Informação, bacharel em Sistemas de Inf
 Participei do projeto Nordestinas Digitais, atuando em atividades de programação em Python e introdução à análise de dados com alunas da rede estadual de ensino. Também desenvolvi o Women's Safety Dashboard, painel interativo em Power BI para visualização de dados sobre óbitos de mulheres no Piauí.
 
 ---
+<p align="left">
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/clara_fernandeess07/" target="_blank">
+        <img
+            alt="Instagram"
+            title="Meu Instagram"
+            src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+        />
+    </a>
 
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/clara-fernandes-a624a3222" target="_blank">
+        <img
+            alt="LinkedIn"
+            title="Meu LinkedIn"
+            src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+        />
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/clara-ferna" target="_blank">
+        <img
+            alt="GitHub"
+            title="Meu GitHub"
+            src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+        />
+    </a>
+</p>
 ### 📊 Tecnologias e Ferramentas
 
 <img align="left" alt="Power BI" title="Power BI" width="35px"
@@ -65,21 +92,6 @@ Desenvolvimento de um dashboard interativo em Power BI para análise da distribu
 
 ---
 
-### 📊 Estatísticas do GitHub
-
-<p>
-  <img 
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-  />
-
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
-  />
-</p>
-
----
 
 ### 📫 Contato
 
