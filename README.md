@@ -9,35 +9,17 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 ---
 
 <p align="left">
-
-    <!-- Instagram -->
-    <a href="https://www.instagram.com/clara_fernandeess07/">
-        <img
-            alt="Instagram"
-            title="Meu Instagram"
-            src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-        />
-    </a>
-
-    <!-- LinkedIn -->
-    <a href="https://www.linkedin.com/in/clara-fernandes-a624a3222">
-        <img
-            alt="LinkedIn"
-            title="Meu LinkedIn"
-            src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-        />
-    </a>
-
-    <!-- GitHub -->
-    <a href="https://github.com/clara-ferna">
-        <img
-            alt="GitHub"
-            title="Meu GitHub"
-            src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
-        />
-    </a>
-
+  <a href="https://www.instagram.com/clara_fernandeess07/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://www.linkedin.com/in/clara-fernandes-a624a3222">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/clara-ferna">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
+
 ----
 ### 📊 Tecnologias e Ferramentas
 
