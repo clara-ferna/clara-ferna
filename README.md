@@ -7,9 +7,11 @@ Profissional da área de Tecnologia da Informação, bacharel em Sistemas de Inf
 Participei do projeto Nordestinas Digitais, atuando em atividades de programação em Python e introdução à análise de dados com alunas da rede estadual de ensino. Também desenvolvi o Women's Safety Dashboard, painel interativo em Power BI para visualização de dados sobre óbitos de mulheres no Piauí.
 
 ---
+
 <p align="left">
+
     <!-- Instagram -->
-    <a href="https://www.instagram.com/clara_fernandeess07/" target="_blank">
+    <a href="https://www.instagram.com/clara_fernandeess07/">
         <img
             alt="Instagram"
             title="Meu Instagram"
@@ -18,7 +20,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
     </a>
 
     <!-- LinkedIn -->
-    <a href="https://www.linkedin.com/in/clara-fernandes-a624a3222" target="_blank">
+    <a href="https://www.linkedin.com/in/clara-fernandes-a624a3222">
         <img
             alt="LinkedIn"
             title="Meu LinkedIn"
@@ -27,14 +29,16 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
     </a>
 
     <!-- GitHub -->
-    <a href="https://github.com/clara-ferna" target="_blank">
+    <a href="https://github.com/clara-ferna">
         <img
             alt="GitHub"
             title="Meu GitHub"
             src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
         />
     </a>
+
 </p>
+----
 ### 📊 Tecnologias e Ferramentas
 
 <img align="left" alt="Power BI" title="Power BI" width="35px"
