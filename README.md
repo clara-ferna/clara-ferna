@@ -30,7 +30,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
   <img alt="CSS3" title="CSS3" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
 </p>
 
-**Conhecimentos:**
+<h3 align="center">♡ Conhecimentos</h3>
 
 - Análise e visualização de dados;
 - Power BI e desenvolvimento de dashboards;
@@ -41,39 +41,28 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
 - Tratamento e validação de dados.
 
 ---
+<h3 align="center">✿ Experiência e Projetos</h3>
 
-### 💼 Experiência Profissional
-
-- **HD Informática:** suporte técnico, ferramentas digitais e apoio pedagógico em informática.
-- **Projeto Nordestina Digital – UFPI:** ensino introdutório de programação em Python, inclusão digital e desenvolvimento de atividades práticas.
-
----
-
-### 🎓 Formação Acadêmica
-
-- Bacharelado em Sistemas de Informação – Universidade Federal do Piauí (UFPI) | Concluído.
-- Ciência de Dados – Universidade Federal de Mato Grosso do Sul (UFMS) | Em andamento.
-- Técnico em Informática – CEEP Ferdinand Freitas.
+**HD Informática:** suporte técnico, ferramentas digitais e apoio pedagógico em informática.
+**Projeto Nordestina Digital – UFPI:** ensino introdutório de programação em Python, inclusão digital e desenvolvimento de atividades práticas.
+**Women’s Safety Dashboard** desenvolvimento de um dashboard interativo no Power BI para análise da distribuição dos óbitos de mulheres por causas externas no estado do Piauí, entre 2015 e 2025.
 
 ---
 
-### 📈 Projetos em Destaque
+<h3 align="center">୨୧ Formação Acadêmica</h3>
 
-**Women's Safety Dashboard**
-
-Desenvolvimento de um dashboard interativo em Power BI para análise da distribuição dos óbitos de mulheres por causas externas no estado do Piauí, entre 2015 e 2025.
-
-- Organização e tratamento de dados públicos do DataSUS.
-- Construção de indicadores e métricas.
-- Desenvolvimento de visualizações interativas.
-- Análise descritiva e apresentação de informações por meio de dashboards.
-
+- **Bacharelado em Sistemas de Informação** — Universidade Federal do Piauí (UFPI).
+- **Ciência de Dados** — Universidade Federal de Mato Grosso do Sul (UFMS).
+- **Técnico de Informática** - Ceep Ferdinand Freitas
+  
 ---
 
-
-### 📫 Contato
+<h3 align="center">♡ Vamos nos conectar?</h3>
 
 - E-mail: clarasantos9y@gmail.com
 - GitHub: [Meu perfil](https://github.com/clara-ferna)
 
 **`Transformando dados em informações e informações em decisões.`**
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:eadcf8,50:f3d8e8,100:d8c5f2&height=100&section=footer" width="100%"/>
+</div>
