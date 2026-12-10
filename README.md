@@ -1,7 +1,7 @@
 
 # 👩🏻‍💻 Clara Fernandes 
 
-**`Analista de Dados | Business Intelligence | Power BI`**
+**`Assistente de Dados | Business Intelligence | Power BI`**
 
 Profissional da área de Tecnologia da Informação, bacharel em Sistemas de Informação pela Universidade Federal do Piauí (UFPI) e atualmente graduanda em Ciência de Dados pela Universidade Federal de Mato Grosso do Sul (UFMS). 
 Participei do projeto Nordestinas Digitais, atuando em atividades de programação em Python e introdução à análise de dados com alunas da rede estadual de ensino. Também desenvolvi o Women's Safety Dashboard, painel interativo em Power BI para visualização de dados sobre óbitos de mulheres no Piauí.
