@@ -17,6 +17,7 @@ Participei do projeto Nordestinas Digitais, atuando em atividades de programaç�
   </a>
 </p>
 
+---
 
 ## 📊 Tecnologias e Ferramentas
 
